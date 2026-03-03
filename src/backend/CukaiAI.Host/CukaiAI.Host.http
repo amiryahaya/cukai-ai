@@ -1,0 +1,37 @@
+@CukaiAI.Host_HostAddress = http://localhost:5000
+
+### Health Check
+GET {{CukaiAI.Host_HostAddress}}/health
+Accept: application/json
+
+### Register
+POST {{CukaiAI.Host_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "password": "Password123!",
+  "fullName": "Test User"
+}
+
+### Login
+POST {{CukaiAI.Host_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "password": "Password123!"
+}
+
+### Get Current User (replace token)
+GET {{CukaiAI.Host_HostAddress}}/api/users/me
+Authorization: Bearer {{access_token}}
+
+### Ask Question (replace token)
+POST {{CukaiAI.Host_HostAddress}}/api/chat/ask
+Content-Type: application/json
+Authorization: Bearer {{access_token}}
+
+{
+  "question": "What are the tax relief categories for YA 2025?"
+}

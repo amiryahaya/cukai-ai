@@ -1,0 +1,237 @@
+# CukaiAI — Production Docker Compose
+# Full stack: API, Frontend, PostgreSQL, Redis, Qdrant, Nginx (with SSL)
+#
+# Prerequisites:
+#   - Copy .env.production.example to .env and fill in secrets
+#   - SSL certificates in /etc/letsencrypt/live/${DOMAIN}/
+#
+# Usage (from project root):
+#   docker compose -f docker-compose.yml -f infra/docker/docker-compose.prod.yml --env-file .env up -d
+#
+# Target server: Hetzner CPX31 (4 vCPU, 8GB RAM, 80GB SSD)
+# Total resource budget: ~3.5 vCPU / ~4.5GB RAM reserved, ~7.5 vCPU / ~7GB limit
+
+services:
+  # ── Application Services ───────────────────
+
+  api:
+    image: ${DOCKER_REGISTRY:-ghcr.io/cukai-ai}/cukai-api:${APP_VERSION:-latest}
+    build:
+      context: ../../src/backend
+      dockerfile: ../../infra/docker/Dockerfile.api
+    container_name: cukai-api
+    expose:
+      - "8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__PostgreSQL: "Host=postgres;Port=5432;Database=${POSTGRES_DB:-cukai_ai};Username=${POSTGRES_USER:-cukai};Password=${POSTGRES_PASSWORD}"
+      ConnectionStrings__Redis: "redis:6379,password=${REDIS_PASSWORD}"
+      Qdrant__Host: "qdrant"
+      Qdrant__Port: "6334"
+      Qdrant__ApiKey: "${QDRANT_API_KEY}"
+      Jwt__Secret: "${JWT_SECRET}"
+      Jwt__Issuer: "CukaiAI"
+      Jwt__Audience: "CukaiAI-Users"
+      Claude__ApiKey: "${CLAUDE_API_KEY}"
+      Claude__Model: "claude-sonnet-4-5-20250514"
+      Security__EncryptionKey: "${ENCRYPTION_KEY}"
+      Cors__AllowedOrigins__0: "https://${DOMAIN:-cukai.ai}"
+      Sentry__Dsn: "${SENTRY_DSN}"
+      Sentry__Environment: "production"
+    networks:
+      - cukai-internal
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1536M
+        reservations:
+          cpus: "0.5"
+          memory: 512M
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8080/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  frontend:
+    image: ${DOCKER_REGISTRY:-ghcr.io/cukai-ai}/cukai-frontend:${APP_VERSION:-latest}
+    build:
+      context: ../../src/frontend
+      dockerfile: ../../infra/docker/Dockerfile.frontend
+    container_name: cukai-frontend
+    expose:
+      - "3000"
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_API_URL: "https://${DOMAIN:-cukai.ai}"
+      NEXT_PUBLIC_SENTRY_DSN: "${SENTRY_DSN_FRONTEND}"
+    networks:
+      - cukai-internal
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+        reservations:
+          cpus: "0.25"
+          memory: 128M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # ── Reverse Proxy ──────────────────────────
+
+  nginx:
+    image: nginx:alpine
+    container_name: cukai-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ../../infra/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ${SSL_CERT_PATH:-/etc/letsencrypt}:/etc/letsencrypt:ro
+      - nginx-logs:/var/log/nginx
+    networks:
+      - cukai-internal
+    depends_on:
+      api:
+        condition: service_healthy
+      frontend:
+        condition: service_started
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 128M
+        reservations:
+          cpus: "0.1"
+          memory: 64M
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:80/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  # ── Infrastructure Service Overrides ───────
+
+  postgres:
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-cukai_ai}
+      POSTGRES_USER: ${POSTGRES_USER:-cukai}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports: []  # Do not expose to host in production
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - pg-backups:/backups
+    networks:
+      - cukai-internal
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 2G
+        reservations:
+          cpus: "0.5"
+          memory: 512M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  redis:
+    command: redis-server --requirepass ${REDIS_PASSWORD} --maxmemory 200mb --maxmemory-policy allkeys-lru --appendonly yes
+    ports: []  # Do not expose to host in production
+    volumes:
+      - redisdata:/data
+    networks:
+      - cukai-internal
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256M
+        reservations:
+          cpus: "0.25"
+          memory: 64M
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
+
+  qdrant:
+    ports: []  # Do not expose to host in production
+    volumes:
+      - qdrantdata:/qdrant/storage
+    networks:
+      - cukai-internal
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 2G
+        reservations:
+          cpus: "0.5"
+          memory: 512M
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+# ── Volumes ────────────────────────────────
+
+volumes:
+  pgdata:
+    driver: local
+  redisdata:
+    driver: local
+  qdrantdata:
+    driver: local
+  pg-backups:
+    driver: local
+  nginx-logs:
+    driver: local
+
+# ── Networks ───────────────────────────────
+# Internal network — no external access except through nginx
+
+networks:
+  cukai-internal:
+    driver: bridge
+    internal: false  # nginx needs external access for port binding
+  cukai-network:
+    driver: bridge

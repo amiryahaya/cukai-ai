@@ -1,0 +1,59 @@
+# CukaiAI API — Multi-stage .NET 10 build
+# Build context: src/backend/ (the solution root)
+#
+# Build:  docker build -f infra/docker/Dockerfile.api -t cukai-api src/backend/
+# Run:    docker run -p 8080:8080 cukai-api
+
+# ──────────────────────────────────────────────
+# Stage 1: Build & Publish
+# ──────────────────────────────────────────────
+FROM mcr.microsoft.com/dotnet/sdk:10.0-preview AS build
+WORKDIR /src
+
+# Copy solution and project files first for layer caching
+COPY CukaiAI.sln ./
+COPY CukaiAI.Host/CukaiAI.Host.csproj CukaiAI.Host/
+COPY CukaiAI.SharedKernel/CukaiAI.SharedKernel.csproj CukaiAI.SharedKernel/
+COPY CukaiAI.Infrastructure/CukaiAI.Infrastructure.csproj CukaiAI.Infrastructure/
+COPY Modules/CukaiAI.Modules.Identity/CukaiAI.Modules.Identity.csproj Modules/CukaiAI.Modules.Identity/
+COPY Modules/CukaiAI.Modules.Documents/CukaiAI.Modules.Documents.csproj Modules/CukaiAI.Modules.Documents/
+COPY Modules/CukaiAI.Modules.PersonalTax/CukaiAI.Modules.PersonalTax.csproj Modules/CukaiAI.Modules.PersonalTax/
+COPY Modules/CukaiAI.Modules.Chat/CukaiAI.Modules.Chat.csproj Modules/CukaiAI.Modules.Chat/
+
+# Restore dependencies (cached unless .csproj files change)
+RUN dotnet restore CukaiAI.sln
+
+# Copy everything else and build
+COPY . .
+RUN dotnet publish CukaiAI.Host/CukaiAI.Host.csproj \
+    -c Release \
+    -o /app/publish \
+    --no-restore
+
+# ──────────────────────────────────────────────
+# Stage 2: Runtime
+# ──────────────────────────────────────────────
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-preview AS runtime
+
+# Install curl for healthcheck
+RUN apt-get update && apt-get install -y --no-install-recommends curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create non-root user
+RUN groupadd --gid 1000 dotnet \
+    && useradd --uid 1000 --gid dotnet --shell /bin/bash --create-home dotnet
+
+WORKDIR /app
+COPY --from=build --chown=dotnet:dotnet /app/publish .
+
+USER dotnet
+
+EXPOSE 8080
+
+ENV ASPNETCORE_URLS=http://+:8080
+ENV ASPNETCORE_ENVIRONMENT=Production
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+    CMD curl -sf http://localhost:8080/health || exit 1
+
+ENTRYPOINT ["dotnet", "CukaiAI.Host.dll"]

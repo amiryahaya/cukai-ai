@@ -1,0 +1,51 @@
+{
+  "sections": {
+    "filing": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN official pages + Nota Penerangan BE 2024 + Filing Programme 2025 + Borang BE 2024",
+      "files": 11,
+      "note": "Covers: overview, intro, how-to-file, residence status, deadlines, assessment types, FAQ (61 Q&As), filing programme, Nota Penerangan (2 parts), Borang BE field reference"
+    },
+    "rates-schedules": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN official pages + Nota Penerangan BE 2024 + Budget 2026 third-party analysis",
+      "files": 4,
+      "note": "Covers: resident tax rates (YA 2022-2025), non-resident rates, rebates, Budget 2026 personal tax changes summary"
+    },
+    "reliefs": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN official pages + Tax Relief Flyer YA 2025 + Nota Penerangan BE 2024",
+      "files": 3,
+      "note": "Covers: YA 2024/2025 relief overview with all amounts, detailed YA 2025 flyer, donations/gifts deductions"
+    },
+    "public-rulings": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN Public Rulings",
+      "files": 5,
+      "note": "PR 7/2025, PR 5/2022, PR 3/2023, PR 11/2017, PR 5/2019 — focused extracts for RAG"
+    },
+    "third-party": {
+      "last_verified": "2026-03-02",
+      "source_version": "PwC Tax Summaries (4 pages), RinggitPlus Tax Guide",
+      "files": 5,
+      "note": "Third-party reference material. Not primary authority — use for plain-language explanations."
+    },
+    "shared-budget": {
+      "last_verified": "2026-03-02",
+      "source_version": "KPMG, Deloitte, EY Budget 2026 analysis",
+      "files": 3,
+      "note": "Budget 2026 analysis from Big 4 firms. Cross-cutting content in shared/budget/."
+    }
+  },
+  "sections_pending": [],
+  "totals": {
+    "markdown_files": 31,
+    "metadata_files": 3,
+    "source_pdfs": 9,
+    "budget_files": 3,
+    "total_files": 43,
+    "total_faqs_captured": 61,
+    "third_party_sources_fetched": 8,
+    "public_rulings_processed": 5
+  }
+}

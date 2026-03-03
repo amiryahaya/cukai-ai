@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:sdk.myinvois.hasil.gov.my)",
+      "WebFetch(domain:www.hasil.gov.my)",
+      "Bash(curl:*)",
+      "WebFetch(domain:www.cleartax.com)",
+      "WebFetch(domain:www.yycadvisors.com)",
+      "WebFetch(domain:jomeinvoice.my)",
+      "WebFetch(domain:www.flick.network)",
+      "WebFetch(domain:axxis-consulting.com)",
+      "WebFetch(domain:www.vatupdate.com)",
+      "WebSearch",
+      "WebFetch(domain:www.bdo.my)",
+      "WebFetch(domain:www.pwc.com)",
+      "Bash(mv:*)",
+      "Bash(ls:*)",
+      "Bash(do if:*)",
+      "Bash(test:*)",
+      "WebFetch(domain:phl.hasil.gov.my)",
+      "WebFetch(domain:taxsummaries.pwc.com)",
+      "WebFetch(domain:ringgitplus.com)",
+      "Bash(python3:*)",
+      "Bash(docker:*)",
+      "Bash(wc:*)",
+      "Bash(dotnet:*)",
+      "Bash(node:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(rm:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npm test:*)",
+      "Bash(grep:*)",
+      "Bash(git reset:*)",
+      "Bash(git checkout:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

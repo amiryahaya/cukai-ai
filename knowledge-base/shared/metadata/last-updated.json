@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "budget": {
+      "last_verified": "2026-03-02",
+      "source_version": "KPMG, Deloitte, EY Budget 2026 analysis",
+      "files": 3,
+      "note": "Third-party Budget 2026 analysis from Big 4 firms. Covers personal tax, corporate tax, indirect tax, and incentive changes."
+    },
+    "ita-1967": {
+      "last_verified": "2026-03-02",
+      "source_version": "Synthesized from 11 Public Rulings, Nota Penerangan BE 2024, Explanatory Notes B 2024, Schedule 3, and other primary LHDN sources",
+      "files": 8,
+      "note": "Covers: Act structure overview, Sections 4-6A (income sources/charge), Section 7 (residence), Sections 13-39 (income/deductions), Sections 44-49 (reliefs/deductions), Sections 51/110 (tax credits/MTD), Sections 77-120 (filing/penalties), Schedules 1/3/6 (rates/allowances/exemptions)"
+    },
+    "lhdn-general": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN official website (hasil.gov.my) + synthesized from existing KB content",
+      "files": 5,
+      "note": "Covers: MyTax portal guide, TIN registration, LHDN contact/branches, penalties/offences summary, record-keeping/audit process"
+    }
+  },
+  "sections_pending": [],
+  "totals": {
+    "markdown_files": 16,
+    "metadata_files": 3,
+    "total_files": 19,
+    "budget_files": 3,
+    "ita_1967_files": 8,
+    "lhdn_general_files": 5,
+    "synthesized_files": 10,
+    "fetched_from_web": 6,
+    "sources_registered": 18
+  }
+}

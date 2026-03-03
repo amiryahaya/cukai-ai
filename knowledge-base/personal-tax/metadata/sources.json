@@ -1,0 +1,307 @@
+{
+  "sources": [
+    {
+      "id": "lhdn-individual-main",
+      "title": "LHDN Individual Tax Main Page",
+      "url": "https://www.hasil.gov.my/en/individual/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-what-is-income-tax",
+      "title": "What is Income Tax",
+      "url": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/what-is-income-tax/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-who-is-taxable",
+      "title": "Who is Taxable",
+      "url": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/who-is-taxable/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-when-is-taxable",
+      "title": "When is Income Taxable",
+      "url": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/when-is-taxable/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-how-to-file",
+      "title": "How to File Your Tax",
+      "url": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/how-to-file-your-tax/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-how-to-submit-itrf",
+      "title": "How to Submit Your ITRF",
+      "url": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/how-to-submit-your-itrf/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-residence-status",
+      "title": "Residence Status — Section 7 ITA 1967",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/residence-status/section-7-ita-1967/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-tax-reliefs",
+      "title": "Tax Reliefs",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-reliefs/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-rebates",
+      "title": "Tax Rebates",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/rebates/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-tax-rate",
+      "title": "Tax Rates — Resident Individuals",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-rate/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-non-resident",
+      "title": "Tax Rates — Non-Resident",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/non-resident/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-itrf-deadlines",
+      "title": "ITRF Filing Deadlines",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/itrf-deadlines/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-type-of-assessment",
+      "title": "Type of Assessment",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/type-of-assessment/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-donations-gifts",
+      "title": "Donations / Gifts",
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/donations-gifts/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-faq-individual",
+      "title": "Frequently Asked Questions — Individual",
+      "url": "https://www.hasil.gov.my/en/individual/others/frequently-asked-question-individual/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "total_faqs": 61
+    },
+    {
+      "id": "lhdn-tax-relief-flyer-ya2025",
+      "title": "Tax Relief Flyer — Resident Individual YA 2025",
+      "url": "https://www.hasil.gov.my/media/levea53b/flyers-pelepasan-cukai-2025_bi_mfa2312.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "pages": 1,
+      "note": "Visual infographic flyer — all relief categories with amounts"
+    },
+    {
+      "id": "lhdn-filing-programme-2025",
+      "title": "Return Form Filing Programme for 2025",
+      "url": "https://www.hasil.gov.my/media/tvojk1ho/rf-filing-programme-for-2025.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "pages": 8,
+      "note": "Published 30 December 2024. Covers all RF types, deadlines, grace periods, guide notes."
+    },
+    {
+      "id": "lhdn-nota-penerangan-be2024",
+      "title": "Nota Penerangan BE 2024 — Explanatory Notes for Form BE",
+      "url": "https://www.hasil.gov.my/media/zb3kye0x/nota_penerangan_be2024_1.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "pages": 34,
+      "files_created": 2,
+      "note": "Official line-by-line guide for Form BE YA 2024. Split into Part 1 (income computation B1-B23) and Part 2 (reliefs G1-G22 + other sections)."
+    },
+    {
+      "id": "lhdn-borang-be-2024",
+      "title": "Borang BE 2024 — Income Tax Return Form",
+      "url": "https://www.hasil.gov.my/media/rqqmgotz/borang-nyata_be2024_1.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "pages": 5,
+      "note": "Official BE form (CP4B Pin. 2024) with all field references A1-L9."
+    },
+    {
+      "id": "pr-07-2025",
+      "title": "Public Ruling 7/2025 — Gifts/Contributions & Allowable Deductions",
+      "url": "https://www.hasil.gov.my/media/0jbegsui/pr-7-2025.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Focused extract: 7 deduction categories, limits, computation flow, worked scenarios"
+    },
+    {
+      "id": "pr-05-2022",
+      "title": "Public Ruling 5/2022 — Computation of Total Income & Chargeable Income",
+      "url": "https://www.hasil.gov.my/media/qwfbqhog/pr-5_2022.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Focused extract: 6-step computation chain, basis period rules, worked example"
+    },
+    {
+      "id": "pr-03-2023",
+      "title": "Public Ruling 3/2023 — Computation of Income Tax & Tax Payable",
+      "url": "https://www.hasil.gov.my/media/ld2lnn23/pr-3-2023.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Focused extract: Schedule 1 tax rates YA 2024, rebate rules, worked examples"
+    },
+    {
+      "id": "pr-11-2017",
+      "title": "Public Ruling 11/2017 — Residence Status of Individuals",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/PR_11_2017.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Focused extract: 4 qualifying conditions, temporary absence rules, decision flowchart"
+    },
+    {
+      "id": "pr-05-2019",
+      "title": "Public Ruling 5/2019 — Perquisites from Employment",
+      "url": "http://lampiran1.hasil.gov.my/pdf/pdfam/PR_05_2019.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Focused extract: taxable vs exempt perquisites, VOLA 30% rule, gratuity rules, Form EA mapping"
+    },
+    {
+      "id": "pwc-personal-income",
+      "title": "PwC — Taxes on Personal Income (Malaysia)",
+      "url": "https://taxsummaries.pwc.com/malaysia/individual/taxes-on-personal-income",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "pwc-deductions",
+      "title": "PwC — Individual Deductions (Malaysia)",
+      "url": "https://taxsummaries.pwc.com/malaysia/individual/deductions",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "pwc-income-determination",
+      "title": "PwC — Income Determination (Malaysia)",
+      "url": "https://taxsummaries.pwc.com/malaysia/individual/income-determination",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "pwc-tax-administration",
+      "title": "PwC — Tax Administration (Malaysia)",
+      "url": "https://taxsummaries.pwc.com/malaysia/individual/tax-administration",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "ringgitplus-tax-guide",
+      "title": "RinggitPlus — Malaysia Personal Income Tax Guide 2025 (YA 2024)",
+      "url": "https://ringgitplus.com/en/blog/income-tax/malaysia-personal-income-tax-guide-2025-ya-2024.html",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "kpmg-budget-2026",
+      "title": "KPMG — Malaysia Budget 2026 Flash Alert",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2025/oct/flash-alert-2025-207.html",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "deloitte-budget-2026",
+      "title": "Deloitte — Malaysia Budget 2026 Snapshot",
+      "url": "https://www2.deloitte.com/my/en/pages/tax/articles/malaysia-budget-2026-snapshot.html",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "ey-budget-2026",
+      "title": "EY — Malaysia Tax Snapshots 2026",
+      "url": "https://www.ey.com/en_my/tax/ey-tax-snapshots-2026",
+      "type": "HTML/PDF",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# Test projects
+CukaiAI.Tests.Unit/
+CukaiAI.Tests.Integration/
+CukaiAI.Tests.E2E/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# Environment files
+.env*
+appsettings.Development.json
+
+# Git
+.git/
+.gitignore

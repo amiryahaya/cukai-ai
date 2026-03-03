@@ -1,0 +1,41 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+*.DotSettings.user
+*.db
+*.db-journal
+
+# Node
+node_modules/
+.next/
+out/
+.env*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+coverage/
+
+# Docker
+docker-compose.override.yml
+
+# Secrets
+.env
+*.pem
+*.key
+appsettings.Development.json
+
+# Uploads (user data — never commit)
+uploads/

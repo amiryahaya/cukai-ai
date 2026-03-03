@@ -1,0 +1,429 @@
+{
+  "sources": [
+    {
+      "id": "sdk-api-overview",
+      "title": "e-Invoice API Overview",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-submit-documents",
+      "title": "Submit Documents API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/02-submit-documents/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-cancel-document",
+      "title": "Cancel Document API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/03-cancel-document/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-reject-document",
+      "title": "Reject Document API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/04-reject-document/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-get-recent-documents",
+      "title": "Get Recent Documents API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/05-get-recent-documents/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-get-submission",
+      "title": "Get Submission API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/06-get-submission/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-get-document",
+      "title": "Get Document API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/07-get-document/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-get-document-details",
+      "title": "Get Document Details API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/08-get-document-details/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-search-documents",
+      "title": "Search Documents API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/09-search-documents/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-validate-tin",
+      "title": "Validate Taxpayer's TIN API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/01-validate-taxpayer-tin/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-search-tin",
+      "title": "Search Taxpayer's TIN API",
+      "url": "https://sdk.myinvois.hasil.gov.my/einvoicingapi/10-search-taxpayer-tin/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-signature",
+      "title": "Digital Signature Guide",
+      "url": "https://sdk.myinvois.hasil.gov.my/signature/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-validation-rules",
+      "title": "Document Validation Rules",
+      "url": "https://sdk.myinvois.hasil.gov.my/document-validation-rules/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-codes-overview",
+      "title": "Code Tables Overview",
+      "url": "https://sdk.myinvois.hasil.gov.my/codes/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-types",
+      "title": "Document Types",
+      "url": "https://sdk.myinvois.hasil.gov.my/types/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-integration-practices",
+      "title": "Integration Practices",
+      "url": "https://sdk.myinvois.hasil.gov.my/integration-practices/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-faq",
+      "title": "FAQ (General, Signature, Postman, Integration)",
+      "url": "https://sdk.myinvois.hasil.gov.my/faq/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-release-notes",
+      "title": "SDK Release Notes",
+      "url": "https://sdk.myinvois.hasil.gov.my/release-notes/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-login-taxpayer",
+      "title": "Login as Taxpayer System API",
+      "url": "https://sdk.myinvois.hasil.gov.my/api/07-login-as-taxpayer-system/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "sdk-login-intermediary",
+      "title": "Login as Intermediary System API",
+      "url": "https://sdk.myinvois.hasil.gov.my/api/08-login-as-intermediary-system/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-einvoice-main",
+      "title": "LHDN e-Invoice Main Page",
+      "url": "https://www.hasil.gov.my/en/e-invoice/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-about-einvoice",
+      "title": "About e-Invoice",
+      "url": "https://www.hasil.gov.my/en/e-invoice/implementation-of-e-invoicing-in-malaysia/about-e-invoice/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-benefits-einvoice",
+      "title": "Benefits of e-Invoice",
+      "url": "https://www.hasil.gov.my/en/e-invoice/implementation-of-e-invoicing-in-malaysia/benefits-of-e-invoice/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched-partial",
+      "note": "Benefits details are in an image (infographic), not extractable as text"
+    },
+    {
+      "id": "lhdn-model-overview",
+      "title": "Overview of the e-Invoice Model",
+      "url": "https://www.hasil.gov.my/en/e-invoice/implementation-of-e-invoicing-in-malaysia/overview-of-the-e-invoice-model/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-implementation-timeline",
+      "title": "e-Invoice Implementation Timeline",
+      "url": "https://www.hasil.gov.my/en/e-invoice/implementation-of-e-invoicing-in-malaysia/e-invoice-implementation-timeline/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-reference-materials",
+      "title": "Reference for the Implementation of e-Invoice",
+      "url": "https://www.hasil.gov.my/en/e-invoice/reference-for-the-implementation-of-e-invoice/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Hub page linking to guidelines, FAQ, and SDK"
+    },
+    {
+      "id": "lhdn-faq-page",
+      "title": "FAQ Directory Page",
+      "url": "https://www.hasil.gov.my/en/e-invoice/reference-for-the-implementation-of-e-invoice/frequently-asked-questions/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Directory page — actual FAQs are in PDF downloads"
+    },
+    {
+      "id": "lhdn-myinvois-portal",
+      "title": "MyInvois Portal Page",
+      "url": "https://www.hasil.gov.my/en/e-invoice/myinvois-portal/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-communication-publicity",
+      "title": "Communication and Publicity",
+      "url": "https://www.hasil.gov.my/en/e-invoice/communication-and-publicity/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Hub page linking to media releases, interviews, videos, articles, infographics"
+    },
+    {
+      "id": "lhdn-einvoice-events",
+      "title": "e-Invoice Events",
+      "url": "https://www.hasil.gov.my/en/e-invoice/e-invoice-events/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "200+ webinar/briefing events across Malaysian states"
+    },
+    {
+      "id": "lhdn-einvoice-guideline",
+      "title": "IRBM e-Invoice Guideline v4.6",
+      "url": "https://www.hasil.gov.my/media/fzagbaj2/irbm-e-invoice-guideline.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "pages": 57,
+      "files_created": 6,
+      "note": "Covers exemptions, API integration workflow, portal manual, 55 mandatory fields, data security, UID/QR code"
+    },
+    {
+      "id": "lhdn-einvoice-specific-guideline",
+      "title": "IRBM e-Invoice Specific Guideline v4.6",
+      "url": "https://www.hasil.gov.my/media/uwwehxwq/irbm-e-invoice-specific-guideline.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "pages": 132,
+      "files_created": 14,
+      "note": "Covers all business scenarios (B2B, B2C, cross-border, self-billed, e-commerce, agents, dividends, etc.), currency exchange, interim relaxation"
+    },
+    {
+      "id": "lhdn-einvoice-general-faqs",
+      "title": "LHDNM e-Invoice General FAQs",
+      "url": "https://www.hasil.gov.my/media/0xqitc2t/lhdnm-e-invoice-general-faqs.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "pages": 41,
+      "total_faqs": 126,
+      "files_created": 5,
+      "note": "126 Q&As across 5 parts: General (Q1-Q17), Scope/Process (Q18-Q88), MSME (Q89-Q102), Interim Relaxation (Q103-Q112), Systems/Security (Q113-Q126)"
+    },
+    {
+      "id": "cleartax-overview",
+      "title": "ClearTax Malaysia e-Invoicing Overview",
+      "url": "https://www.cleartax.com/my/en/e-invoicing-malaysia",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "MDEC-accredited provider. Comprehensive overview with penalties, tax incentives, implementation challenges."
+    },
+    {
+      "id": "yyc-advisors-guide",
+      "title": "YYC Advisors Guide to e-Invoice System",
+      "url": "https://www.yycadvisors.com/guide-to-understanding-e-invoice-syetem-in-malaysia.html",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Big 4 level advisory. Consolidated invoice restrictions (10 prohibited categories), self-billed scenarios, AR/AP impact."
+    },
+    {
+      "id": "jomeinvoice-faqs",
+      "title": "JomeInvoice Malaysia e-Invoicing FAQs",
+      "url": "https://jomeinvoice.my/latest-malaysia-e-invoicing-faqs/",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "59 FAQs across 5 parts: General, Scope/Process, MSME, Interim Relaxation, Portal/API."
+    },
+    {
+      "id": "flick-network-b2b-b2g",
+      "title": "Flick Network B2B & B2G e-Invoicing Guide",
+      "url": "https://www.flick.network/en-my/b2b-b2g-e-invoicing-malaysia-guide",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "B2B/B2G specific. 7-year record retention, ERP integration, system downtime contingency."
+    },
+    {
+      "id": "axxis-consulting-phase4",
+      "title": "Axxis Consulting LHDN e-Invoicing 2026 Update",
+      "url": "https://axxis-consulting.com/lhdn-e-invoicing-2026-update/",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Phase 4 SME focus. RM10K consolidation rule, compliance methods comparison, SAP integration."
+    },
+    {
+      "id": "pwc-malaysia-guide",
+      "title": "PwC Malaysia e-Invoicing Guide",
+      "url": "https://www.pwc.com/my/en/services/tax/e-invoicing.html",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "note": "Big 4 firm. Middleware integration option, training programs, Phase 5 mention (Jul 2026 for <RM1M)."
+    },
+    {
+      "id": "bdo-malaysia-guide",
+      "title": "BDO Malaysia e-Invoicing Guide",
+      "url": "https://www.bdo.my/en-gb/insights/featured-insights/guide-to-e-invoicing-in-malaysia",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": null,
+      "status": "fetch-failed",
+      "note": "403 Forbidden — server blocked access."
+    },
+    {
+      "id": "sdk-sample-payloads",
+      "title": "SDK Sample Document Payloads",
+      "url": "https://sdk.myinvois.hasil.gov.my/sample/",
+      "type": "XML/JSON",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "files_downloaded": 44,
+      "note": "All 8 document types x 2 versions (1.0, 1.1) x 2 formats (XML, JSON). Invoice has 4 variants (standard, foreign currency, multi-line, consolidated)."
+    },
+    {
+      "id": "sdk-signed-samples",
+      "title": "SDK Signed Document Samples",
+      "url": "https://sdk.myinvois.hasil.gov.my/files/one-doc-signed.xml",
+      "type": "XML/JSON",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "files_downloaded": 2,
+      "note": "Signed invoice examples with XAdES digital signature (XML and JSON)."
+    },
+    {
+      "id": "sdk-postman-collection",
+      "title": "SDK Postman Collection & Environments",
+      "url": "https://sdk.myinvois.hasil.gov.my/postman/",
+      "type": "JSON",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "files_downloaded": 3,
+      "note": "Postman collection for all API endpoints + PROD and SANDBOX environment configs."
+    },
+    {
+      "id": "vatupdate-briefing",
+      "title": "VATUpdate Malaysia e-Invoicing Briefing",
+      "url": "https://www.vatupdate.com/2025/12/07/briefing-document-comprehensive-overview-of-e-invoicing-compliance-in-malaysia/",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": null,
+      "status": "fetch-failed",
+      "note": "JS-heavy page, content not extractable via static fetch."
+    }
+  ]
+}

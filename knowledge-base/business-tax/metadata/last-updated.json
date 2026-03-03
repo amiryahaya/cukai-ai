@@ -1,0 +1,44 @@
+{
+  "sections": {
+    "filing": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN official pages + Explanatory Notes B 2024 + Borang B 2024",
+      "files": 10,
+      "note": "Covers: overview, company FAQ (35 Q&As), digital business, company tax rates, non-resident overview, Explanatory Notes B 2024 (3 parts), Borang B field reference, Form B vs Form BE differences"
+    },
+    "income-computation": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN Allowable Expenses Slide + Explanatory Notes B 2024 + all PRs",
+      "files": 2,
+      "note": "Covers: allowable/non-allowable expenses (S.33/S.39), business income computation guide (synthesized step-by-step)"
+    },
+    "capital-allowances": {
+      "last_verified": "2026-03-02",
+      "source_version": "Schedule 3 ITA 1967 + PR 6/2022 + PR 3/2021 + PR 12/2014 + PR 6/2015",
+      "files": 2,
+      "note": "Covers: Schedule 3 rates table (full legislative extract), capital allowance quick reference (consolidated from all sources)"
+    },
+    "public-rulings": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN Public Rulings",
+      "files": 6,
+      "note": "PR 6/2022 (Accelerated CA), PR 12/2014 (QP&M Pt1), PR 6/2015 (QP&M Pt2), PR 3/2021 (Small Value Assets), PR 12/2018 (Rental Income), PR 1/2022 (Unabsorbed Business Losses)"
+    },
+    "third-party": {
+      "last_verified": "2026-03-02",
+      "source_version": "PwC Tax Summaries (2 pages), ClearTax (2 pages), RinggitPlus (1 page)",
+      "files": 5,
+      "note": "Third-party reference material. Not primary authority — use for plain-language explanations and practical guidance."
+    }
+  },
+  "sections_pending": [],
+  "totals": {
+    "markdown_files": 25,
+    "metadata_files": 3,
+    "source_pdfs": 9,
+    "total_files": 37,
+    "total_faqs_captured": 35,
+    "third_party_sources_fetched": 5,
+    "public_rulings_processed": 6
+  }
+}

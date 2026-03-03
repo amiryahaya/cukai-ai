@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CukaiAI.Infrastructure\CukaiAI.Infrastructure.csproj" />
+    <ProjectReference Include="..\CukaiAI.SharedKernel\CukaiAI.SharedKernel.csproj" />
+    <ProjectReference Include="..\Modules\CukaiAI.Modules.Identity\CukaiAI.Modules.Identity.csproj" />
+    <ProjectReference Include="..\Modules\CukaiAI.Modules.Documents\CukaiAI.Modules.Documents.csproj" />
+    <ProjectReference Include="..\Modules\CukaiAI.Modules.PersonalTax\CukaiAI.Modules.PersonalTax.csproj" />
+    <ProjectReference Include="..\Modules\CukaiAI.Modules.Chat\CukaiAI.Modules.Chat.csproj" />
+  </ItemGroup>
+
+  <!-- Health check and JWT packages flow transitively from Infrastructure -->
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

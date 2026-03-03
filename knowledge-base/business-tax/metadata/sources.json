@@ -1,0 +1,193 @@
+{
+  "sources": [
+    {
+      "id": "lhdn-company-main",
+      "title": "LHDN Company Tax Main Page",
+      "url": "https://www.hasil.gov.my/en/company/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-company-faq",
+      "title": "LHDN Company FAQ",
+      "url": "https://www.hasil.gov.my/en/company/frequently-asked-question-company/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-digital-business",
+      "title": "LHDN Digital Business Registration",
+      "url": "https://www.hasil.gov.my/en/company/digital-business/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-company-tax-rates",
+      "title": "LHDN Company Tax Rates",
+      "url": "https://www.hasil.gov.my/en/company/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-non-resident-company",
+      "title": "LHDN Non-Resident Company Overview",
+      "url": "https://www.hasil.gov.my/en/company/",
+      "type": "HTML",
+      "authority": "primary",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "lhdn-explanatory-notes-b2024",
+      "title": "Explanatory Notes B 2024 (Form B)",
+      "url": "https://www.hasil.gov.my/media/eaglbe10/explanatory_notes_b2024_2.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 36,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/explanatory_notes_b2024.pdf"
+    },
+    {
+      "id": "lhdn-allowable-expenses-slide",
+      "title": "Allowable and Non-Allowable Expenses Slide",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/Allowable_And_Non_Allowable_Expenses_Slide.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 20,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/allowable_non_allowable_expenses.pdf"
+    },
+    {
+      "id": "lhdn-schedule-3-ita1967",
+      "title": "Schedule 3 ITA 1967 — Capital Allowances and Charges",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/Schedule_3.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 65,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/schedule_3_ita1967.pdf"
+    },
+    {
+      "id": "pr-06-2022",
+      "title": "PR 6/2022 — Accelerated Capital Allowance",
+      "url": "https://www.hasil.gov.my/media/3h0i14yq/pr_6_2022.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 35,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/pr_6_2022_accelerated_ca.pdf"
+    },
+    {
+      "id": "pr-12-2014",
+      "title": "PR 12/2014 — Qualifying Plant & Machinery (Part 1)",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/PR_12_2014.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 15,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/pr_12_2014_qualifying_plant_machinery_pt1.pdf"
+    },
+    {
+      "id": "pr-06-2015",
+      "title": "PR 6/2015 — Qualifying Plant & Machinery (Part 2)",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/PR_6_2015.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 22,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/pr_6_2015_qualifying_plant_machinery_pt2.pdf"
+    },
+    {
+      "id": "pr-03-2021",
+      "title": "PR 3/2021 — Special Allowances for Small Value Assets",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/PR_03_2021.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 19,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/pr_03_2021_small_value_assets.pdf"
+    },
+    {
+      "id": "pr-12-2018",
+      "title": "PR 12/2018 — Income from Letting of Real Property",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/PR_12_2018.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 28,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/pr_12_2018_rental_income.pdf"
+    },
+    {
+      "id": "pr-01-2022",
+      "title": "PR 1/2022 — Time Limit for Unabsorbed Adjusted Business Losses",
+      "url": "https://phl.hasil.gov.my/pdf/pdfam/PR_01_2022.pdf",
+      "type": "PDF",
+      "authority": "primary",
+      "pages": 18,
+      "last_fetched": "2026-03-02",
+      "status": "fetched",
+      "local_file": "source-pdfs/pr_01_2022_unabsorbed_business_losses.pdf"
+    },
+    {
+      "id": "pwc-corporate-income",
+      "title": "PwC — Corporate Taxes on Income (Malaysia)",
+      "url": "https://taxsummaries.pwc.com/malaysia/corporate/taxes-on-corporate-income",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "pwc-corporate-deductions",
+      "title": "PwC — Corporate Deductions (Malaysia)",
+      "url": "https://taxsummaries.pwc.com/malaysia/corporate/deductions",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "cleartax-capital-allowance",
+      "title": "ClearTax — Capital Allowance Malaysia",
+      "url": "https://cleartax.com/my/en/capital-allowance",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "cleartax-form-b",
+      "title": "ClearTax — Form B Malaysia Guide",
+      "url": "https://cleartax.com/my/en/form-b-malaysia",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    },
+    {
+      "id": "ringgitplus-side-business",
+      "title": "RinggitPlus — How to File Income Tax for Side Business",
+      "url": "https://ringgitplus.com/en/blog/income-tax/how-to-file-income-tax-for-your-side-business.html",
+      "type": "HTML",
+      "authority": "third-party",
+      "last_fetched": "2026-03-02",
+      "status": "fetched"
+    }
+  ]
+}

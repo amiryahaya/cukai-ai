@@ -1,0 +1,75 @@
+{
+  "sections": {
+    "01-overview": {
+      "last_verified": "2026-03-02",
+      "source_version": "LHDN official pages + Guideline v4.6 + General FAQs PDF",
+      "files": 6,
+      "note": "Covers: what is e-invoice, timeline, model overview, resources directory, exemptions, general FAQ (Q1-Q17)"
+    },
+    "02-document-types": {
+      "last_verified": "2026-03-02",
+      "source_version": "SDK as of 2026-02-06",
+      "files": 1
+    },
+    "03-data-requirements": {
+      "last_verified": "2026-03-02",
+      "source_version": "SDK + Guideline v4.6 + Specific Guideline v4.6",
+      "files": 3,
+      "note": "Covers: 55 mandatory fields, digital signature, currency/exchange rates"
+    },
+    "04-submission-process": {
+      "last_verified": "2026-03-02",
+      "source_version": "SDK + Guideline v4.6 + General FAQs PDF",
+      "files": 8,
+      "note": "Covers: submit API, cancel, reject, validation rules, API integration overview, portal manual, UID/QR code, scope/process FAQ (Q18-Q88)"
+    },
+    "05-business-scenarios": {
+      "last_verified": "2026-03-02",
+      "source_version": "Specific Guideline v4.6",
+      "files": 12,
+      "note": "Covers: B2B, B2C, cross-border (export/import), self-billed (9 scenarios), e-commerce, agents/dealers, statements, disbursement, employment, dividends, foreign income"
+    },
+    "07-msme-specific": {
+      "last_verified": "2026-03-02",
+      "source_version": "General FAQs PDF",
+      "files": 1,
+      "note": "MSME FAQ Q89-Q102 (14 Q&As with turnover calculation examples)"
+    },
+    "08-technical-integration": {
+      "last_verified": "2026-03-02",
+      "source_version": "SDK as of 2026-02-06",
+      "files": 6
+    },
+    "09-code-tables": {
+      "last_verified": "2026-03-02",
+      "source_version": "SDK as of 2026-02-06",
+      "files": 7
+    },
+    "10-compliance-operations": {
+      "last_verified": "2026-03-02",
+      "source_version": "Guideline v4.6 + General FAQs PDF",
+      "files": 4,
+      "note": "Covers: data security/privacy, interim relaxation period + FAQ (Q103-Q112), systems/security FAQ (Q113-Q126)"
+    },
+    "11-third-party-explainers": {
+      "last_verified": "2026-03-02",
+      "source_version": "ClearTax, YYC Advisors, JomeInvoice, Flick Network, Axxis Consulting, PwC Malaysia",
+      "files": 6,
+      "note": "Third-party reference material. 6 files from 6 sources (BDO 403 blocked, VATUpdate JS extraction failed). Not primary authority — use for plain-language explanations and common question identification."
+    }
+  },
+  "sections_pending": [
+    "06-industry-specific"
+  ],
+  "totals": {
+    "markdown_files": 56,
+    "metadata_files": 3,
+    "source_pdfs": 3,
+    "sdk_sample_files": 49,
+    "total_files": 110,
+    "total_faqs_captured": 185,
+    "third_party_sources_fetched": 6,
+    "third_party_sources_failed": 2
+  },
+  "note": "06-industry-specific remains empty — industry-specific scenarios are covered within 05-business-scenarios. All primary sources collected."
+}
